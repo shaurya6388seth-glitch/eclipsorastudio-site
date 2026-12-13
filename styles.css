@@ -66,8 +66,30 @@ main {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: var(--bg-scrim), var(--bg-image) center / cover no-repeat;
-  transition: background 0.3s ease;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+
+.showcase-bg-dark {
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 45%, rgba(11, 7, 20, 0.35) 0%, rgba(11, 7, 20, 0.25) 100%),
+    url("assets/bg-dark.jpg") center / cover no-repeat;
+  opacity: 1;
+}
+
+.showcase-bg-light {
+  background:
+    radial-gradient(ellipse 60% 70% at 50% 45%, rgba(250, 248, 252, 0.4) 0%, rgba(250, 248, 252, 0.12) 100%),
+    url("assets/bg-light.jpg") center / cover no-repeat;
+  opacity: 0;
+}
+
+html[data-theme="light"] .showcase-bg-dark {
+  opacity: 0;
+}
+
+html[data-theme="light"] .showcase-bg-light {
+  opacity: 1;
 }
 
 .container {
