@@ -17,7 +17,7 @@
   const syncThemeUI = () => {
     const isLight = root.getAttribute("data-theme") === "light";
     if (label) {
-      label.textContent = isLight ? "Light" : "Dark";
+      label.textContent = isLight ? "Dark" : "Light";
     }
     if (heroImg) {
       heroImg.src = isLight ? "assets/hero-character-light.png" : "assets/hero-character.png";

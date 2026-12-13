@@ -12,23 +12,7 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="page-bg" aria-hidden="true"></div>
-  <div class="bg-splatter-layer" aria-hidden="true"></div>
-  <div class="bg-pages" aria-hidden="true">
-    <svg class="bg-page bg-page-left" viewBox="0 0 220 300" fill="none">
-      <rect x="8" y="8" width="204" height="284" rx="8" stroke="currentColor" stroke-width="1.5" />
-      <rect x="22" y="24" width="176" height="96" rx="3" stroke="currentColor" stroke-width="1" />
-      <rect x="22" y="132" width="84" height="142" rx="3" stroke="currentColor" stroke-width="1" />
-      <rect x="116" y="132" width="82" height="66" rx="3" stroke="currentColor" stroke-width="1" />
-      <rect x="116" y="208" width="82" height="66" rx="3" stroke="currentColor" stroke-width="1" />
-    </svg>
-    <svg class="bg-page bg-page-right" viewBox="0 0 220 300" fill="none">
-      <rect x="8" y="8" width="204" height="284" rx="8" stroke="currentColor" stroke-width="1.5" />
-      <rect x="22" y="24" width="110" height="120" rx="3" stroke="currentColor" stroke-width="1" />
-      <rect x="142" y="24" width="56" height="120" rx="3" stroke="currentColor" stroke-width="1" />
-      <rect x="22" y="156" width="176" height="118" rx="3" stroke="currentColor" stroke-width="1" />
-    </svg>
-  </div>
+  <div class="showcase-bg" aria-hidden="true"></div>
 
   <header class="topbar">
     <div class="container topbar-inner">
@@ -39,7 +23,11 @@
           <a href="#novels">Novels</a>
         </nav>
         <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle dark or light mode">
-          <span class="theme-label">Dark</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <span class="theme-label">Light</span>
         </button>
       </div>
     </div>
@@ -48,9 +36,6 @@
   <main id="top">
     <section class="hero">
       <div class="container hero-inner">
-        <div class="hero-character-wrap">
-          <img src="assets/hero-character.png" alt="Eclipsora Studio character with moon, pens, and manga panels" class="hero-character" />
-        </div>
         <h1>ECLIPSORA <em>STUDIO</em></h1>
         <p class="hero-subtitle">Making a Manga From Scratch — Art, Storytelling &amp; Comics.</p>
 
@@ -119,7 +104,7 @@
           <div class="empty-box">
             <span class="empty-badge">COMING SOON</span>
             <p class="empty-title">No novels published yet</p>
-            <p class="empty-sub">Original stories will appear here once released.</p>
+            <p class="empty-sub">Original chapters will appear here once released.</p>
           </div>
         </section>
       </div>
@@ -129,6 +114,7 @@
   <footer class="footer">
     <div class="container footer-inner">
       <span>© <span id="year"></span> Eclipsora Studio</span>
+      <a href="with-icon.html" class="footer-link">Hero Icon Version →</a>
       <span>@eclipsorastudio</span>
     </div>
   </footer>
