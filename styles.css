@@ -72,14 +72,14 @@ main {
 
 .showcase-bg-dark {
   background:
-    radial-gradient(ellipse 60% 70% at 50% 45%, rgba(11, 7, 20, 0.35) 0%, rgba(11, 7, 20, 0.25) 100%),
+    radial-gradient(ellipse 46% 48% at 50% 42%, rgba(109, 40, 217, 0.24) 0%, rgba(76, 29, 149, 0.12) 48%, rgba(11, 7, 20, 0.25) 100%),
     url("assets/bg-dark.jpg") center / cover no-repeat;
   opacity: 1;
 }
 
 .showcase-bg-light {
   background:
-    radial-gradient(ellipse 60% 70% at 50% 45%, rgba(250, 248, 252, 0.4) 0%, rgba(250, 248, 252, 0.12) 100%),
+    radial-gradient(ellipse 46% 48% at 50% 42%, rgba(167, 139, 250, 0.22) 0%, rgba(196, 181, 253, 0.1) 48%, rgba(250, 248, 252, 0.08) 100%),
     url("assets/bg-light.jpg") center / cover no-repeat;
   opacity: 0;
 }
